@@ -1,7 +1,10 @@
 ### Papers to help understand the infinite hmm ###
 [Beam Sampling for the iHMM](http://www.machinelearning.org/archive/icml2008/papers/679.pdf) - Van Gael et al. 2008
+
 [The infinite HMM for unsupervised PoS tagging](http://mlg.eng.cam.ac.uk/pub/pdf/VanVlaGha09.pdf)
+
 [Why doesn't EM find good HMM POS-taggers?](http://www.cs.brandeis.edu/~marc/misc/proceedings/acl-2007/EMNLP-CoNLL2007/pdf/EMNLP-CoNLL200731.pdf)
+
 [Hierarchical Dirichlet Processes](http://www.ark.cs.cmu.edu/LS2/images/d/d3/Teh2004.pdf)
 
 ### ACL anthology papers citing Jain and Neal
