@@ -10,7 +10,7 @@
 
 [Why doesn't EM find good HMM POS-taggers?](http://www.cs.brandeis.edu/~marc/misc/proceedings/acl-2007/EMNLP-CoNLL2007/pdf/EMNLP-CoNLL200731.pdf)
 
-[http://www.cs.bgu.ac.il/~yoavg/publications/acl2008pos.pdf](EM Can Find Pretty Good POS Taggers)
+[EM Can Find Pretty Good POS Taggers](http://www.cs.bgu.ac.il/~yoavg/publications/acl2008pos.pdf)
 
 ### ACL anthology papers citing Jain and Neal
 [Blocked Inference in Bayesian Tree Substitution Grammars](http://aclweb.org/anthology/P/P10/P10-2042.pdf) Cohn and Blunsom 2010
