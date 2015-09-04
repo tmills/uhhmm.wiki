@@ -1,7 +1,7 @@
 ### Papers to help understand the infinite hmm ###
 [Beam Sampling for the iHMM](http://www.machinelearning.org/archive/icml2008/papers/679.pdf) - Van Gael et al. 2008
 
-[The infinite HMM for unsupervised PoS tagging](http://mlg.eng.cam.ac.uk/pub/pdf/VanVlaGha09.pdf)
+[The infinite HMM for unsupervised PoS tagging](http://mlg.eng.cam.ac.uk/pub/pdf/VanVlaGha09.pdf) - Van Gael
 
 [Hierarchical Dirichlet Processes](http://www.ark.cs.cmu.edu/LS2/images/d/d3/Teh2004.pdf) - Teh et al 2004
 
@@ -10,7 +10,7 @@
 
 [Why doesn't EM find good HMM POS-taggers?](http://www.cs.brandeis.edu/~marc/misc/proceedings/acl-2007/EMNLP-CoNLL2007/pdf/EMNLP-CoNLL200731.pdf)
 
-[http://www.cs.bgu.ac.il/~yoavg/publications/acl2008pos.pdf](http://www.anthology.aclweb.org/P/P08/P08-1.pdf#page=790)
+[http://www.cs.bgu.ac.il/~yoavg/publications/acl2008pos.pdf](EM Can Find Pretty Good POS Taggers)
 
 ### ACL anthology papers citing Jain and Neal
 [Blocked Inference in Bayesian Tree Substitution Grammars](http://aclweb.org/anthology/P/P10/P10-2042.pdf) Cohn and Blunsom 2010
