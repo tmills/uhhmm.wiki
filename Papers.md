@@ -1,3 +1,8 @@
+### Tutorials
+[Bayesian inference with tears](http://www.isi.edu/natural-language/people/bayes-with-tears.pdf)
+
+[Gibbs Sampling for the Uninitiated](http://www.umiacs.umd.edu/~resnik/pubs/LAMP-TR-153.pdf)
+
 ### Papers to help understand the infinite hmm ###
 [Beam Sampling for the iHMM](http://www.machinelearning.org/archive/icml2008/papers/679.pdf) - Van Gael et al. 2008
 
